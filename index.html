@@ -1,55 +1,123 @@
 <!DOCTYPE html>
-<html lang="es">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<html lang="es-PE">
 
-  <title>Apusign | Firma digital, biometría y OTP para empresas</title>
+<head>
+
+  <meta charset="UTF-8" />
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  />
+
+
+  <!-- =========================================================
+       SEO PRINCIPAL
+       ========================================================= -->
+
+  <title>
+    ApuSign | Firma Digital con Terceros para Empresas en Perú
+  </title>
 
   <meta
     name="description"
-    content="Firma contratos, boletas, constancias y otros documentos con certificado digital, biometría y OTP. Crea flujos de firma con múltiples participantes desde cualquier lugar."
+    content="ApuSign permite enviar documentos a clientes, proveedores y colaboradores, configurar múltiples firmantes y gestionar flujos de firma digital con certificado digital, biometría u OTP."
   />
 
   <meta
     name="keywords"
-    content="firma digital, firma electrónica, certificado digital, biometría, OTP, firma de contratos, firma de documentos, flujos de firma, Apusign, ACJ Soluciones, Perú"
+    content="ApuSign, firma digital con terceros, firma digital empresas, firma documentos online, múltiples firmantes, certificado digital, biometría, OTP, firma de contratos, flujos de firma digital, Perú"
   />
 
-  <meta name="author" content="ACJ Soluciones" />
-  <meta name="robots" content="index, follow" />
+  <meta
+    name="author"
+    content="ACJ Soluciones"
+  />
+
+  <meta
+    name="robots"
+    content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+  />
+
+  <meta
+    name="theme-color"
+    content="#1f2a73"
+  />
+
+
+  <!-- =========================================================
+       CANONICAL
+       ========================================================= -->
+
+  <link
+    rel="canonical"
+    href="https://apusign.com/"
+  />
+
+
+  <!-- =========================================================
+       OPEN GRAPH
+       ========================================================= -->
 
   <meta
     property="og:title"
-    content="Apusign | Firma documentos de forma fácil, rápida y segura"
+    content="ApuSign | Firma Digital con Terceros para Empresas"
   />
 
   <meta
     property="og:description"
-    content="Crea flujos de firma con certificado digital, biometría y OTP. Firma con todas las personas que necesites, estén donde estén."
+    content="Envía documentos a clientes, proveedores y colaboradores, configura múltiples firmantes y gestiona procesos de firma digital desde un solo flujo."
   />
 
-  <meta property="og:type" content="website" />
-  <meta property="og:locale" content="es_PE" />
+  <meta
+    property="og:type"
+    content="website"
+  />
+
+  <meta
+    property="og:url"
+    content="https://apusign.com/"
+  />
+
+  <meta
+    property="og:locale"
+    content="es_PE"
+  />
+
+  <meta
+    property="og:site_name"
+    content="ApuSign"
+  />
 
   <meta
     property="og:image"
-    content="https://www.acj.pe/assets/apusign-social.jpg"
+    content="https://apusign.com/assets/apusign-social.jpg"
   />
 
-  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- =========================================================
+       TWITTER / SOCIAL
+       ========================================================= -->
+
+  <meta
+    name="twitter:card"
+    content="summary_large_image"
+  />
 
   <meta
     name="twitter:title"
-    content="Apusign | Firma digital para empresas"
+    content="ApuSign | Firma Digital para Empresas"
   />
 
   <meta
     name="twitter:description"
-    content="Agiliza la firma de documentos con certificado digital, biometría y OTP."
+    content="Gestiona documentos, múltiples firmantes y procesos de firma digital con clientes, proveedores y colaboradores."
   />
 
-  <link rel="canonical" href="https://www.acj.pe/apusign" />
+  <meta
+    name="twitter:image"
+    content="https://apusign.com/assets/apusign-social.jpg"
+  />
 
 
   <style>
@@ -85,6 +153,10 @@
 
 
     body {
+      width: 100%;
+      max-width: 100%;
+      overflow-x: clip;
+
       font-family:
         Inter,
         ui-sans-serif,
@@ -285,6 +357,7 @@
       background: rgba(255, 255, 255, 0.92);
 
       backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
 
       border-bottom:
         1px solid rgba(229, 232, 242, 0.85);
@@ -330,6 +403,11 @@
 
       font-size: 0.93rem;
       font-weight: 700;
+    }
+
+
+    .nav-links a:hover {
+      color: var(--accent);
     }
 
 
@@ -448,6 +526,7 @@
         rgba(255,255,255,0.78);
 
       backdrop-filter: blur(15px);
+      -webkit-backdrop-filter: blur(15px);
 
       box-shadow: var(--shadow);
     }
@@ -893,11 +972,13 @@
 
 
     summary {
+      position: relative;
+
       list-style: none;
 
       cursor: pointer;
 
-      padding: 21px 24px;
+      padding: 21px 55px 21px 24px;
 
       font-weight: 850;
 
@@ -907,6 +988,28 @@
 
     summary::-webkit-details-marker {
       display: none;
+    }
+
+
+    summary::after {
+      content: "+";
+
+      position: absolute;
+
+      right: 22px;
+      top: 50%;
+
+      transform: translateY(-50%);
+
+      color: var(--accent);
+
+      font-size: 1.35rem;
+      font-weight: 900;
+    }
+
+
+    details[open] summary::after {
+      content: "−";
     }
 
 
@@ -1079,8 +1182,6 @@
     }
 
 
-    /* Honeypot anti bots */
-
     .hp-field {
       position: absolute !important;
 
@@ -1099,69 +1200,186 @@
 
 
     /* ========================================
-       FOOTER
+       FOOTER APUSIGN
     ======================================== */
 
-    footer {
-      padding: 34px 0;
+    .site-footer {
+      padding: 68px 0 24px;
 
-      color: #dce2f1;
+      color: #ffffff;
 
       background: #0e1436;
     }
 
 
-    .footer-grid {
-      display: flex;
+    .site-footer .footer-grid {
+      display: grid;
 
-      align-items: center;
-      justify-content: space-between;
+      grid-template-columns:
+        1.35fr
+        .9fr
+        .9fr
+        1.15fr;
 
-      gap: 24px;
+      align-items: start;
+
+      gap: 48px;
+
+      padding-bottom: 46px;
     }
 
 
-    .footer-copy {
-      font-size: 0.86rem;
+    .site-footer .footer-brand {
+      display: block;
 
-      color: #9da8c4;
+      max-width: 320px;
     }
 
 
-    .footer-brand {
+    .site-footer .footer-brand .brand {
+      display: inline-flex;
+
+      margin-bottom: 17px;
+    }
+
+
+    .site-footer .footer-logo {
+      display: block;
+
+      width: auto;
+      height: 58px;
+
+      max-width: 175px;
+
+      object-fit: contain;
+
+      background: transparent;
+
+      padding: 0;
+
+      border-radius: 0;
+    }
+
+
+    .site-footer .footer-brand p {
+      max-width: 300px;
+
+      margin-bottom: 21px;
+
+      color:
+        rgba(255,255,255,.67);
+
+      font-size:
+        .86rem;
+
+      line-height:
+        1.65;
+    }
+
+
+    .footer-eyebrow {
+      display: block;
+
+      margin-bottom: 4px;
+
+      color:
+        rgba(255,255,255,.42);
+
+      font-size:
+        .69rem;
+
+      font-weight:
+        800;
+
+      letter-spacing:
+        .1em;
+
+      text-transform:
+        uppercase;
+    }
+
+
+    .footer-accred {
+      color: #ffffff;
+
+      font-size:
+        .91rem;
+    }
+
+
+    .site-footer nav {
       display: flex;
 
       flex-direction: column;
 
       align-items: flex-start;
 
-      gap: 12px;
+      gap: 10px;
     }
 
 
-    .footer-logo {
-      width: 150px;
-      height: auto;
+    .site-footer nav h3 {
+      margin-bottom: 4px;
 
-      display: block;
+      color: #ffffff;
 
-      object-fit: contain;
+      font-size: .88rem;
 
-      background: #ffffff;
-
-      border-radius: 12px;
-
-      padding: 8px 12px;
+      letter-spacing: 0;
     }
 
 
-    .footer-brand small {
-      color: #9da8c4;
+    .site-footer nav a,
+    .site-footer nav > span {
+      color:
+        rgba(255,255,255,.65);
 
-      font-size: 11px;
-      font-weight: 600;
+      font-size:
+        .83rem;
 
-      letter-spacing: .04em;
+      line-height:
+        1.55;
+    }
+
+
+    .site-footer nav a {
+      transition:
+        color .2s ease;
+    }
+
+
+    .site-footer nav a:hover {
+      color: #ffffff;
+    }
+
+
+    .footer-contact-line {
+      margin-bottom: 3px;
+    }
+
+
+    .site-footer .copyright {
+      display: flex;
+
+      justify-content: space-between;
+
+      align-items: center;
+
+      gap: 20px;
+
+      padding-top: 21px;
+
+      border-top:
+        1px solid rgba(255,255,255,.11);
+    }
+
+
+    .site-footer .copyright span {
+      color:
+        rgba(255,255,255,.42);
+
+      font-size:
+        .74rem;
     }
 
 
@@ -1213,6 +1431,15 @@
           1px solid var(--border);
 
         padding-bottom: 16px;
+      }
+
+
+      .site-footer .footer-grid {
+        grid-template-columns:
+          repeat(2, minmax(0, 1fr));
+
+        gap:
+          40px 56px;
       }
 
     }
@@ -1293,13 +1520,6 @@
       }
 
 
-      .footer-grid {
-        flex-direction: column;
-
-        align-items: flex-start;
-      }
-
-
       .nav .btn {
         padding-inline: 14px;
 
@@ -1312,8 +1532,31 @@
       }
 
 
-      .footer-logo {
-        width: 130px;
+      .site-footer {
+        padding-top: 52px;
+      }
+
+
+      .site-footer .footer-grid {
+        grid-template-columns: 1fr;
+
+        gap: 34px;
+
+        padding-bottom: 34px;
+      }
+
+
+      .site-footer .footer-brand {
+        max-width: none;
+      }
+
+
+      .site-footer .copyright {
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 7px;
       }
 
     }
@@ -1321,27 +1564,159 @@
   </style>
 
 
-  <!-- ========================================
-       STRUCTURED DATA
-  ======================================== -->
+  <!-- =========================================================
+       SCHEMA SEO + AEO + GEO
+       ========================================================= -->
 
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "Apusign",
-    "applicationCategory": "BusinessApplication",
-    "operatingSystem": "Web",
-    "description": "Plataforma para firmar documentos con certificado digital, biometría y OTP mediante flujos de trabajo.",
-    "provider": {
-      "@type": "Organization",
-      "name": "ACJ Soluciones",
-      "url": "https://www.acj.pe"
-    },
-    "offers": {
-      "@type": "Offer",
-      "availability": "https://schema.org/InStock"
-    }
+    "@graph": [
+
+      {
+        "@type": "Organization",
+        "@id": "https://apusign.com/#organization",
+        "name": "ACJ Soluciones",
+        "url": "https://www.acj.pe/",
+        "description": "Empresa peruana especializada en soluciones tecnológicas de firma digital e integración empresarial.",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Jr. Cruz del Sur N.° 140, Of. 1115, Centro Empresarial Time",
+          "addressLocality": "Santiago de Surco",
+          "addressRegion": "Lima",
+          "addressCountry": "PE"
+        },
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "telephone": "+51 904 726 882",
+          "email": "comercial@acj.pe",
+          "contactType": "ventas",
+          "areaServed": "PE",
+          "availableLanguage": "es"
+        }
+      },
+
+      {
+        "@type": "WebSite",
+        "@id": "https://apusign.com/#website",
+        "url": "https://apusign.com/",
+        "name": "ApuSign",
+        "publisher": {
+          "@id": "https://apusign.com/#organization"
+        },
+        "inLanguage": "es-PE"
+      },
+
+      {
+        "@type": "WebPage",
+        "@id": "https://apusign.com/#webpage",
+        "url": "https://apusign.com/",
+        "name": "ApuSign | Firma Digital con Terceros para Empresas",
+        "description": "Plataforma para gestionar documentos, múltiples firmantes y procesos de firma digital con clientes, proveedores y colaboradores.",
+        "isPartOf": {
+          "@id": "https://apusign.com/#website"
+        },
+        "about": {
+          "@id": "https://apusign.com/#software"
+        },
+        "inLanguage": "es-PE"
+      },
+
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://apusign.com/#software",
+        "name": "ApuSign",
+        "url": "https://apusign.com/",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web",
+        "description": "Plataforma para enviar documentos a terceros, configurar múltiples firmantes y gestionar flujos de firma mediante certificado digital, biometría u OTP.",
+        "provider": {
+          "@id": "https://apusign.com/#organization"
+        }
+      },
+
+      {
+        "@type": "Service",
+        "@id": "https://apusign.com/#service",
+        "name": "Gestión de firma digital con terceros",
+        "serviceType": "Firma digital empresarial",
+        "provider": {
+          "@id": "https://apusign.com/#organization"
+        },
+        "areaServed": {
+          "@type": "Country",
+          "name": "Perú"
+        },
+        "description": "Servicio para gestionar documentos que deben ser firmados por clientes, proveedores, colaboradores u otros participantes mediante flujos digitales."
+      },
+
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+
+          {
+            "@type": "Question",
+            "name": "¿El firmante necesita estar en la misma ciudad?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. El firmante recibe un enlace por correo electrónico y puede revisar, identificarse y firmar desde el lugar donde se encuentre."
+            }
+          },
+
+          {
+            "@type": "Question",
+            "name": "¿Puedo agregar a varias personas en un mismo documento?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí. ApuSign permite incorporar múltiples participantes y organizar el proceso mediante un flujo de trabajo."
+            }
+          },
+
+          {
+            "@type": "Question",
+            "name": "¿Qué métodos de firma e identificación utiliza ApuSign?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "La plataforma puede operar con certificado digital, biometría y OTP según el flujo definido para cada proceso."
+            }
+          },
+
+          {
+            "@type": "Question",
+            "name": "¿Qué tipos de documentos puedo gestionar?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "ApuSign puede utilizarse para contratos, boletas, constancias, acuerdos, autorizaciones y otros documentos empresariales."
+            }
+          },
+
+          {
+            "@type": "Question",
+            "name": "¿Puedo descargar el documento al finalizar?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí. Una vez completado el proceso, el documento puede descargarse y almacenarse en el repositorio de la organización."
+            }
+          }
+
+        ]
+      },
+
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "ApuSign",
+            "item": "https://apusign.com/"
+          }
+
+        ]
+      }
+
+    ]
   }
   </script>
 
@@ -1351,13 +1726,1835 @@
 <body>
 
 
-  <!-- ========================================
-       HEADER
-  ======================================== -->
+<!-- =========================================================
+     HEADER
+     ========================================================= -->
 
-  <header>
+<header>
 
-    <div class="container nav">
+  <div class="container nav">
+
+    <a
+      class="brand"
+      href="#inicio"
+      aria-label="ApuSign - Inicio"
+    >
+
+      <img
+        src="assets/logo-acj-apusign.png"
+        alt="ApuSign de ACJ Soluciones"
+        class="brand-logo"
+        width="380"
+        height="120"
+        fetchpriority="high"
+      >
+
+    </a>
+
+
+    <nav
+      class="nav-links"
+      aria-label="Navegación principal"
+    >
+
+      <a href="#solucion">
+        Solución
+      </a>
+
+      <a href="#como-funciona">
+        Cómo funciona
+      </a>
+
+      <a href="#beneficios">
+        Beneficios
+      </a>
+
+      <a href="#sectores">
+        Sectores
+      </a>
+
+      <a href="#preguntas">
+        Preguntas
+      </a>
+
+    </nav>
+
+
+    <a
+      class="btn btn-primary"
+      href="#demo"
+    >
+      Solicitar demo
+    </a>
+
+  </div>
+
+</header>
+
+
+
+<main>
+
+
+<!-- =========================================================
+     HERO
+     ========================================================= -->
+
+<section
+  class="hero"
+  id="inicio"
+>
+
+  <div class="container">
+
+
+    <div class="hero-grid">
+
+
+      <div>
+
+        <span class="eyebrow">
+          Firma digital con terceros para empresas
+        </span>
+
+
+        <h1>
+
+          Firma documentos con todas las personas que necesites,
+
+          <span class="highlight">
+            estén donde estén.
+          </span>
+
+        </h1>
+
+
+        <p class="lead">
+
+          ApuSign permite crear flujos de trabajo para gestionar contratos,
+          boletas, constancias y otros documentos con clientes, proveedores
+          y colaboradores mediante certificado digital, biometría u OTP.
+
+        </p>
+
+
+        <div class="btn-row">
+
+          <a
+            class="btn btn-primary"
+            href="#demo"
+          >
+            Quiero una demostración
+          </a>
+
+          <a
+            class="btn btn-secondary"
+            href="#como-funciona"
+          >
+            Ver cómo funciona
+          </a>
+
+        </div>
+
+
+        <div
+          class="hero-points"
+          aria-label="Características principales de ApuSign"
+        >
+
+          <span>
+            Múltiples firmantes
+          </span>
+
+          <span>
+            Identificación configurable
+          </span>
+
+          <span>
+            Operación paperless
+          </span>
+
+        </div>
+
+      </div>
+
+
+
+      <div
+        class="hero-visual"
+        aria-label="Flujo digital de firma con múltiples participantes"
+      >
+
+
+        <div class="floating-badge one">
+
+          <span class="floating-icon">
+            ✓
+          </span>
+
+          Identidad validada
+
+        </div>
+
+
+        <div class="visual-card">
+
+
+          <svg
+            viewBox="0 0 690 520"
+            role="img"
+            aria-labelledby="apusignIllustrationTitle apusignIllustrationDesc"
+          >
+
+
+            <title id="apusignIllustrationTitle">
+              Flujo digital de firma de documentos con ApuSign
+            </title>
+
+
+            <desc id="apusignIllustrationDesc">
+              Un documento es enviado a diferentes participantes para su revisión, identificación y firma desde distintos dispositivos.
+            </desc>
+
+
+            <defs>
+
+              <linearGradient
+                id="screenGradient"
+                x1="0"
+                x2="1"
+                y1="0"
+                y2="1"
+              >
+
+                <stop
+                  offset="0%"
+                  stop-color="#1f2a73"
+                />
+
+                <stop
+                  offset="100%"
+                  stop-color="#d51a73"
+                />
+
+              </linearGradient>
+
+
+              <filter
+                id="shadow"
+                x="-20%"
+                y="-20%"
+                width="140%"
+                height="140%"
+              >
+
+                <feDropShadow
+                  dx="0"
+                  dy="18"
+                  stdDeviation="18"
+                  flood-color="#182033"
+                  flood-opacity="0.14"
+                />
+
+              </filter>
+
+            </defs>
+
+
+            <rect
+              x="85"
+              y="35"
+              width="520"
+              height="390"
+              rx="28"
+              fill="#ffffff"
+              filter="url(#shadow)"
+            />
+
+
+            <rect
+              x="85"
+              y="35"
+              width="520"
+              height="66"
+              rx="28"
+              fill="url(#screenGradient)"
+            />
+
+
+            <circle cx="125" cy="68" r="8" fill="#ffffff" opacity=".75" />
+            <circle cx="151" cy="68" r="8" fill="#ffffff" opacity=".45" />
+            <circle cx="177" cy="68" r="8" fill="#ffffff" opacity=".28" />
+
+
+            <rect
+              x="119"
+              y="130"
+              width="220"
+              height="250"
+              rx="18"
+              fill="#f4f6ff"
+            />
+
+
+            <rect
+              x="148"
+              y="160"
+              width="160"
+              height="15"
+              rx="7"
+              fill="#1f2a73"
+              opacity=".76"
+            />
+
+
+            <rect
+              x="148"
+              y="193"
+              width="130"
+              height="9"
+              rx="4"
+              fill="#aeb6ca"
+            />
+
+
+            <rect
+              x="148"
+              y="215"
+              width="160"
+              height="9"
+              rx="4"
+              fill="#c6ccda"
+            />
+
+
+            <rect
+              x="148"
+              y="237"
+              width="140"
+              height="9"
+              rx="4"
+              fill="#c6ccda"
+            />
+
+
+            <rect
+              x="148"
+              y="282"
+              width="144"
+              height="58"
+              rx="11"
+              fill="#ffffff"
+              stroke="#d51a73"
+              stroke-width="3"
+            />
+
+
+            <path
+              d="M166 317 C195 280 222 335 270 298"
+              stroke="#d51a73"
+              stroke-width="5"
+              fill="none"
+              stroke-linecap="round"
+            />
+
+
+            <circle
+              cx="290"
+              cy="316"
+              r="10"
+              fill="#d51a73"
+              opacity=".15"
+            />
+
+
+            <rect
+              x="373"
+              y="133"
+              width="188"
+              height="62"
+              rx="16"
+              fill="#fff0f7"
+            />
+
+
+            <circle
+              cx="407"
+              cy="164"
+              r="18"
+              fill="#d51a73"
+            />
+
+
+            <path
+              d="M400 164 l5 5 10 -12"
+              stroke="#fff"
+              stroke-width="4"
+              fill="none"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+
+
+            <rect
+              x="438"
+              y="151"
+              width="92"
+              height="8"
+              rx="4"
+              fill="#8f3d6b"
+            />
+
+
+            <rect
+              x="438"
+              y="169"
+              width="70"
+              height="7"
+              rx="4"
+              fill="#c28da9"
+            />
+
+
+            <rect
+              x="373"
+              y="211"
+              width="188"
+              height="62"
+              rx="16"
+              fill="#f4f6ff"
+            />
+
+
+            <circle
+              cx="407"
+              cy="242"
+              r="18"
+              fill="#1f2a73"
+            />
+
+
+            <path
+              d="M407 230 v24 M395 242 h24"
+              stroke="#fff"
+              stroke-width="4"
+              stroke-linecap="round"
+            />
+
+
+            <rect
+              x="438"
+              y="229"
+              width="92"
+              height="8"
+              rx="4"
+              fill="#4b568a"
+            />
+
+
+            <rect
+              x="438"
+              y="247"
+              width="77"
+              height="7"
+              rx="4"
+              fill="#aeb6ca"
+            />
+
+
+            <rect
+              x="373"
+              y="289"
+              width="188"
+              height="62"
+              rx="16"
+              fill="#f4f6ff"
+            />
+
+
+            <circle
+              cx="407"
+              cy="320"
+              r="18"
+              fill="#1f2a73"
+            />
+
+
+            <path
+              d="M398 321 l6 6 12 -15"
+              stroke="#fff"
+              stroke-width="4"
+              fill="none"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+
+
+            <rect
+              x="438"
+              y="307"
+              width="92"
+              height="8"
+              rx="4"
+              fill="#4b568a"
+            />
+
+
+            <rect
+              x="438"
+              y="325"
+              width="82"
+              height="7"
+              rx="4"
+              fill="#aeb6ca"
+            />
+
+
+            <rect
+              x="260"
+              y="405"
+              width="170"
+              height="74"
+              rx="22"
+              fill="url(#screenGradient)"
+              filter="url(#shadow)"
+            />
+
+
+            <path
+              d="M314 443 l17 17 42 -48"
+              stroke="#fff"
+              stroke-width="10"
+              fill="none"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+
+
+          </svg>
+
+        </div>
+
+
+        <div class="floating-badge two">
+
+          <span class="floating-icon">
+            ✉
+          </span>
+
+          Flujo enviado por e-mail
+
+        </div>
+
+      </div>
+
+    </div>
+
+
+
+    <div
+      class="trust-bar"
+      aria-label="Características de ApuSign"
+    >
+
+
+      <div class="trust-item">
+
+        <strong>
+          ApuSign
+        </strong>
+
+        <span>
+          Tecnología de ACJ Soluciones
+        </span>
+
+      </div>
+
+
+      <div class="trust-item">
+
+        <strong>
+          Firma flexible
+        </strong>
+
+        <span>
+          Certificado digital, biometría u OTP
+        </span>
+
+      </div>
+
+
+      <div class="trust-item">
+
+        <strong>
+          Múltiples participantes
+        </strong>
+
+        <span>
+          Agrega los firmantes que necesites
+        </span>
+
+      </div>
+
+
+      <div class="trust-item">
+
+        <strong>
+          Desde cualquier lugar
+        </strong>
+
+        <span>
+          Acceso mediante enlace enviado al firmante
+        </span>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+
+<!-- =========================================================
+     SOLUCIÓN
+     ========================================================= -->
+
+<section
+  class="section"
+  id="solucion"
+>
+
+  <div class="container">
+
+
+    <div class="section-heading center">
+
+      <span class="eyebrow">
+        Preguntas reales. Soluciones concretas.
+      </span>
+
+
+      <h2>
+        ¿Tu proceso de firma todavía depende del papel y la coordinación manual?
+      </h2>
+
+
+      <p
+        class="lead"
+        style="margin-inline:auto"
+      >
+
+        ApuSign transforma la firma de documentos en un flujo digital sencillo,
+        controlado y preparado para operar con personas dentro o fuera de tu empresa.
+
+      </p>
+
+    </div>
+
+
+
+    <div class="problem-grid">
+
+
+      <article class="card question-card">
+
+        <div class="card-icon">
+          01
+        </div>
+
+        <p class="question">
+          ¿Pierdes tiempo enviando documentos y haciendo seguimiento?
+        </p>
+
+        <p class="answer">
+
+          <strong>
+            Centraliza el proceso.
+          </strong>
+
+          Crea un flujo, agrega a los firmantes
+          y permite que cada persona reciba su invitación por correo electrónico.
+
+        </p>
+
+      </article>
+
+
+      <article class="card question-card">
+
+        <div class="card-icon">
+          02
+        </div>
+
+        <p class="question">
+          ¿Necesitas saber quién participa en el proceso?
+        </p>
+
+        <p class="answer">
+
+          <strong>
+            Configura el mecanismo adecuado.
+          </strong>
+
+          ApuSign puede utilizar certificado digital, biometría u OTP
+          según el flujo definido para cada operación.
+
+        </p>
+
+      </article>
+
+
+      <article class="card question-card">
+
+        <div class="card-icon">
+          03
+        </div>
+
+        <p class="question">
+          ¿Tus documentos deben ser firmados por varias personas?
+        </p>
+
+        <p class="answer">
+
+          <strong>
+            Agrega múltiples participantes.
+          </strong>
+
+          Organiza el proceso y mantén el avance
+          de las firmas dentro de un mismo flujo.
+
+        </p>
+
+      </article>
+
+
+      <article class="card question-card">
+
+        <div class="card-icon">
+          04
+        </div>
+
+        <p class="question">
+          ¿Tus clientes o colaboradores están en distintas ciudades?
+        </p>
+
+        <p class="answer">
+
+          <strong>
+            Firma desde cualquier lugar.
+          </strong>
+
+          Cada participante accede al documento mediante
+          una invitación enviada a su correo electrónico.
+
+        </p>
+
+      </article>
+
+
+      <article class="card question-card">
+
+        <div class="card-icon">
+          05
+        </div>
+
+        <p class="question">
+          ¿Quieres reducir impresiones, mensajería y almacenamiento?
+        </p>
+
+        <p class="answer">
+
+          <strong>
+            Digitaliza el ciclo completo.
+          </strong>
+
+          Gestiona el documento electrónicamente y avanza
+          hacia una operación con menor dependencia del papel.
+
+        </p>
+
+      </article>
+
+
+      <article class="card question-card">
+
+        <div class="card-icon">
+          06
+        </div>
+
+        <p class="question">
+          ¿Necesitas una experiencia sencilla para cualquier usuario?
+        </p>
+
+        <p class="answer">
+
+          <strong>
+            Reduce la fricción.
+          </strong>
+
+          El participante visualiza el documento,
+          se identifica y completa el proceso siguiendo instrucciones claras.
+
+        </p>
+
+      </article>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+
+<!-- =========================================================
+     CÓMO FUNCIONA
+     ========================================================= -->
+
+<section
+  class="section section-soft"
+  id="como-funciona"
+>
+
+  <div class="container process-wrap">
+
+
+    <div>
+
+      <span class="eyebrow">
+        Proceso simple
+      </span>
+
+
+      <h2>
+        ¿Cómo se firma un documento con ApuSign?
+      </h2>
+
+
+      <p class="lead">
+
+        En pocos pasos puedes iniciar, gestionar y conservar
+        un proceso de firma con múltiples participantes.
+
+      </p>
+
+
+      <div class="use-cases">
+
+        <span class="chip">
+          Contratos
+        </span>
+
+        <span class="chip">
+          Boletas
+        </span>
+
+        <span class="chip">
+          Constancias
+        </span>
+
+        <span class="chip">
+          Concursos públicos
+        </span>
+
+        <span class="chip">
+          Acuerdos
+        </span>
+
+        <span class="chip">
+          Documentos internos
+        </span>
+
+      </div>
+
+    </div>
+
+
+
+    <div class="process-list">
+
+
+      <article class="process-step">
+
+        <div class="step-number">
+          1
+        </div>
+
+        <div>
+
+          <h3>
+            Sube el documento
+          </h3>
+
+          <p>
+            Carga el archivo que necesitas enviar para firma.
+          </p>
+
+        </div>
+
+      </article>
+
+
+      <article class="process-step">
+
+        <div class="step-number">
+          2
+        </div>
+
+        <div>
+
+          <h3>
+            Agrega a los firmantes
+          </h3>
+
+          <p>
+            Registra los participantes y define cómo intervendrá cada persona.
+          </p>
+
+        </div>
+
+      </article>
+
+
+      <article class="process-step">
+
+        <div class="step-number">
+          3
+        </div>
+
+        <div>
+
+          <h3>
+            Envía la invitación
+          </h3>
+
+          <p>
+            Cada participante recibe un enlace para acceder al documento.
+          </p>
+
+        </div>
+
+      </article>
+
+
+      <article class="process-step">
+
+        <div class="step-number">
+          4
+        </div>
+
+        <div>
+
+          <h3>
+            Identificación y firma
+          </h3>
+
+          <p>
+            La persona revisa el documento y completa
+            el mecanismo de identificación o firma definido.
+          </p>
+
+        </div>
+
+      </article>
+
+
+      <article class="process-step">
+
+        <div class="step-number">
+          5
+        </div>
+
+        <div>
+
+          <h3>
+            Descarga y conserva
+          </h3>
+
+          <p>
+            Obtén el documento resultante y guárdalo
+            en tu repositorio o sistema de gestión.
+          </p>
+
+        </div>
+
+      </article>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+
+<!-- =========================================================
+     BENEFICIOS
+     ========================================================= -->
+
+<section
+  class="section"
+  id="beneficios"
+>
+
+  <div class="container">
+
+
+    <div class="section-heading">
+
+      <span class="eyebrow">
+        Beneficios para tu operación
+      </span>
+
+
+      <h2>
+        Menos tareas manuales. Más velocidad para cerrar procesos.
+      </h2>
+
+
+      <p class="lead">
+
+        ApuSign ayuda a reducir coordinaciones,
+        mejorar la experiencia de los participantes
+        y mantener los documentos organizados dentro de un flujo digital.
+
+      </p>
+
+    </div>
+
+
+
+    <div class="benefit-grid">
+
+
+      <article class="card">
+
+        <div class="card-icon">
+          ✓
+        </div>
+
+        <h3>
+          Identificación del participante
+        </h3>
+
+        <p>
+          Utiliza mecanismos de identificación según el proceso definido.
+        </p>
+
+      </article>
+
+
+      <article class="card">
+
+        <div class="card-icon">
+          ∞
+        </div>
+
+        <h3>
+          Múltiples participantes
+        </h3>
+
+        <p>
+          Incluye a las personas que deban revisar o firmar el documento.
+        </p>
+
+      </article>
+
+
+      <article class="card">
+
+        <div class="card-icon">
+          ⚡
+        </div>
+
+        <h3>
+          Procesos más rápidos
+        </h3>
+
+        <p>
+          Reduce coordinaciones, desplazamientos y esperas vinculadas a procesos físicos.
+        </p>
+
+      </article>
+
+
+      <article class="card">
+
+        <div class="card-icon">
+          ☁
+        </div>
+
+        <h3>
+          Acceso remoto
+        </h3>
+
+        <p>
+          Permite que cada participante intervenga desde el lugar donde se encuentre.
+        </p>
+
+      </article>
+
+
+      <article class="card">
+
+        <div class="card-icon">
+          ▣
+        </div>
+
+        <h3>
+          Operación paperless
+        </h3>
+
+        <p>
+          Disminuye la dependencia de impresiones,
+          mensajería y almacenamiento físico.
+        </p>
+
+      </article>
+
+
+      <article class="card">
+
+        <div class="card-icon">
+          ↓
+        </div>
+
+        <h3>
+          Documento disponible
+        </h3>
+
+        <p>
+          Descarga el archivo resultante y consérvalo
+          en tus sistemas o repositorios.
+        </p>
+
+      </article>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+
+<!-- =========================================================
+     PROPUESTA DE VALOR
+     ========================================================= -->
+
+<section class="section section-soft">
+
+  <div class="container process-wrap">
+
+
+    <div class="value-box">
+
+      <h2>
+        Convierte la firma en una ventaja operativa.
+      </h2>
+
+
+      <p>
+
+        No se trata solamente de dejar de imprimir.
+
+        Se trata de coordinar documentos, participantes
+        y procesos de firma de una manera más rápida,
+        organizada y compatible con la forma
+        en que hoy trabajan las empresas.
+
+      </p>
+
+
+      <ul class="value-list">
+
+        <li>
+          Reduce el tiempo entre el envío y la firma.
+        </li>
+
+        <li>
+          Facilita la participación de clientes,
+          proveedores y colaboradores.
+        </li>
+
+        <li>
+          Estandariza flujos de revisión y firma.
+        </li>
+
+        <li>
+          Mejora la continuidad operativa
+          sin depender de la ubicación física.
+        </li>
+
+      </ul>
+
+    </div>
+
+
+
+    <div>
+
+      <span class="eyebrow">
+        Propuesta de valor
+      </span>
+
+
+      <h2>
+        ¿Por qué seguir esperando días para firmar un documento?
+      </h2>
+
+
+      <p class="lead">
+
+        Con ApuSign, tu empresa puede pasar de un proceso
+        fragmentado y manual a una experiencia digital
+        donde cada participante recibe, revisa,
+        se identifica y firma dentro de un flujo organizado.
+
+      </p>
+
+
+      <div class="btn-row">
+
+        <a
+          class="btn btn-primary"
+          href="#demo"
+        >
+          Digitalizar mi proceso de firma
+        </a>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+
+<!-- =========================================================
+     SECTORES
+     ========================================================= -->
+
+<section
+  class="section"
+  id="sectores"
+>
+
+  <div class="container">
+
+
+    <div class="section-heading center">
+
+      <span class="eyebrow">
+        Una plataforma, múltiples sectores
+      </span>
+
+
+      <h2>
+        ¿Dónde puede utilizarse ApuSign?
+      </h2>
+
+
+      <p
+        class="lead"
+        style="margin-inline:auto"
+      >
+
+        En organizaciones que necesiten gestionar documentos
+        y coordinar la participación de una o varias personas
+        en procesos de firma digital.
+
+      </p>
+
+    </div>
+
+
+
+    <div class="sector-grid">
+
+
+      <article class="card sector-card">
+
+        <div class="card-icon">
+          B
+        </div>
+
+        <h3>
+          Banca y finanzas
+        </h3>
+
+        <p>
+          Contratos, solicitudes, autorizaciones y documentación de clientes.
+        </p>
+
+      </article>
+
+
+      <article class="card sector-card">
+
+        <div class="card-icon">
+          T
+        </div>
+
+        <h3>
+          Telecomunicaciones
+        </h3>
+
+        <p>
+          Altas de servicio, acuerdos comerciales y documentos operativos.
+        </p>
+
+      </article>
+
+
+      <article class="card sector-card">
+
+        <div class="card-icon">
+          +
+        </div>
+
+        <h3>
+          Salud
+        </h3>
+
+        <p>
+          Consentimientos, constancias y documentación administrativa.
+        </p>
+
+      </article>
+
+
+      <article class="card sector-card">
+
+        <div class="card-icon">
+          A
+        </div>
+
+        <h3>
+          Agroexportación
+        </h3>
+
+        <p>
+          Contratos, órdenes, documentación laboral y coordinación con terceros.
+        </p>
+
+      </article>
+
+
+      <article class="card sector-card">
+
+        <div class="card-icon">
+          ⌂
+        </div>
+
+        <h3>
+          Inmobiliaria
+        </h3>
+
+        <p>
+          Reservas, contratos, acuerdos y documentación con clientes y proveedores.
+        </p>
+
+      </article>
+
+
+      <article class="card sector-card">
+
+        <div class="card-icon">
+          E
+        </div>
+
+        <h3>
+          Educación
+        </h3>
+
+        <p>
+          Constancias, matrículas, autorizaciones y documentos institucionales.
+        </p>
+
+      </article>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+
+<!-- =========================================================
+     POR QUÉ ACJ
+     ========================================================= -->
+
+<section class="section section-soft">
+
+  <div class="container">
+
+
+    <div class="section-heading">
+
+      <span class="eyebrow">
+        Tecnología y acompañamiento
+      </span>
+
+
+      <h2>
+        ApuSign es una solución tecnológica de ACJ Soluciones
+      </h2>
+
+    </div>
+
+
+
+    <div class="why-grid">
+
+
+      <article class="why-main">
+
+        <span
+          class="eyebrow"
+          style="
+            background:rgba(255,255,255,.12);
+            color:#fff;
+          "
+        >
+          Experiencia empresarial
+        </span>
+
+
+        <h2>
+          Tecnología para integrar la firma digital a procesos reales de negocio.
+        </h2>
+
+
+        <p>
+
+          ACJ Soluciones desarrolla e implementa soluciones
+          orientadas a firma digital, gestión documental
+          e integración tecnológica para empresas.
+
+        </p>
+
+
+        <p>
+
+          El objetivo de ApuSign es simplificar la coordinación
+          de documentos y participantes mediante flujos digitales
+          que puedan adaptarse a distintas operaciones.
+
+        </p>
+
+      </article>
+
+
+
+      <div class="why-side">
+
+
+        <article class="card">
+
+          <div class="card-icon">
+            01
+          </div>
+
+          <h3>
+            Conocimiento especializado
+          </h3>
+
+          <p>
+            Experiencia en procesos de firma, identificación
+            y gestión documental empresarial.
+          </p>
+
+        </article>
+
+
+        <article class="card">
+
+          <div class="card-icon">
+            02
+          </div>
+
+          <h3>
+            Acompañamiento
+          </h3>
+
+          <p>
+            Ayudamos a evaluar el flujo más adecuado
+            según documentos, participantes y operación.
+          </p>
+
+        </article>
+
+
+        <article class="card">
+
+          <div class="card-icon">
+            03
+          </div>
+
+          <h3>
+            Solución adaptable
+          </h3>
+
+          <p>
+            ApuSign puede aplicarse a distintos tipos
+            de documentos, áreas y sectores.
+          </p>
+
+        </article>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+
+<!-- =========================================================
+     FAQ
+     ========================================================= -->
+
+<section
+  class="section"
+  id="preguntas"
+>
+
+  <div class="container">
+
+
+    <div class="section-heading center">
+
+      <span class="eyebrow">
+        Preguntas frecuentes
+      </span>
+
+
+      <h2>
+        Lo que necesitas saber antes de empezar con ApuSign
+      </h2>
+
+    </div>
+
+
+
+    <div class="faq">
+
+
+      <details>
+
+        <summary>
+          ¿El firmante necesita estar en la misma ciudad?
+        </summary>
+
+        <p>
+          No. El firmante recibe un enlace por correo electrónico
+          y puede revisar, identificarse y firmar desde el lugar donde se encuentre.
+        </p>
+
+      </details>
+
+
+      <details>
+
+        <summary>
+          ¿Puedo agregar a varias personas en un mismo documento?
+        </summary>
+
+        <p>
+          Sí. Puedes incorporar múltiples participantes
+          y organizar el proceso mediante un flujo de trabajo.
+        </p>
+
+      </details>
+
+
+      <details>
+
+        <summary>
+          ¿Qué métodos de firma e identificación utiliza ApuSign?
+        </summary>
+
+        <p>
+          La plataforma puede operar con certificado digital,
+          biometría u OTP, según el flujo definido para cada proceso.
+        </p>
+
+      </details>
+
+
+      <details>
+
+        <summary>
+          ¿Qué tipos de documentos puedo gestionar?
+        </summary>
+
+        <p>
+          Puedes utilizar ApuSign para contratos,
+          boletas, constancias, acuerdos, autorizaciones
+          y otros documentos empresariales.
+        </p>
+
+      </details>
+
+
+      <details>
+
+        <summary>
+          ¿Puedo descargar el documento al finalizar?
+        </summary>
+
+        <p>
+          Sí. Una vez completado el proceso,
+          el documento puede descargarse y almacenarse
+          en el repositorio que utilice tu organización.
+        </p>
+
+      </details>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+
+<!-- =========================================================
+     CTA + FORMULARIO
+     ========================================================= -->
+
+<section
+  class="cta"
+  id="demo"
+>
+
+  <div class="container">
+
+
+    <div class="cta-box">
+
+
+      <div>
+
+        <span
+          class="eyebrow"
+          style="
+            background:rgba(255,255,255,.12);
+            color:#fff;
+          "
+        >
+          Conversemos sobre tu proceso
+        </span>
+
+
+        <h2>
+          ¿Listo para gestionar firmas con clientes, proveedores y colaboradores?
+        </h2>
+
+
+        <p>
+
+          Cuéntanos qué documentos necesitas gestionar
+          y te mostraremos cómo ApuSign puede adaptarse
+          al flujo de tu empresa.
+
+        </p>
+
+
+        <div class="btn-row">
+
+          <a
+            class="btn btn-white"
+            href="mailto:comercial@acj.pe"
+          >
+            Hablar con un asesor
+          </a>
+
+        </div>
+
+      </div>
+
+
+
+      <form
+        class="lead-form"
+        id="demoForm"
+        novalidate
+      >
+
+
+        <div
+          class="hp-field"
+          aria-hidden="true"
+        >
+
+          <label for="website">
+            Website
+          </label>
+
+          <input
+            type="text"
+            id="website"
+            name="website"
+            tabindex="-1"
+            autocomplete="off"
+          >
+
+        </div>
+
+
+
+        <div class="form-grid">
+
+
+          <div class="field">
+
+            <label for="nombre">
+              Nombre *
+            </label>
+
+            <input
+              id="nombre"
+              name="nombre"
+              type="text"
+              placeholder="Tu nombre"
+              maxlength="120"
+              autocomplete="name"
+              required
+            />
+
+          </div>
+
+
+          <div class="field">
+
+            <label for="empresa">
+              Empresa *
+            </label>
+
+            <input
+              id="empresa"
+              name="empresa"
+              type="text"
+              placeholder="Nombre de empresa"
+              maxlength="150"
+              autocomplete="organization"
+              required
+            />
+
+          </div>
+
+
+          <div class="field">
+
+            <label for="email">
+              Correo corporativo *
+            </label>
+
+            <input
+              id="email"
+              name="email"
+              type="email"
+              placeholder="nombre@empresa.com"
+              maxlength="180"
+              autocomplete="email"
+              required
+            />
+
+          </div>
+
+
+          <div class="field">
+
+            <label for="telefono">
+              Teléfono
+            </label>
+
+            <input
+              id="telefono"
+              name="telefono"
+              type="tel"
+              placeholder="+51 999 999 999"
+              maxlength="25"
+              autocomplete="tel"
+            />
+
+          </div>
+
+
+          <div class="field full">
+
+            <label for="mensaje">
+              ¿Qué documentos necesitas firmar?
+            </label>
+
+            <textarea
+              id="mensaje"
+              name="mensaje"
+              maxlength="2000"
+              placeholder="Ejemplo: contratos con clientes y boletas de pago"
+            ></textarea>
+
+          </div>
+
+
+          <div class="field full">
+
+            <button
+              class="btn btn-primary"
+              type="submit"
+            >
+              Solicitar demo de ApuSign
+            </button>
+
+          </div>
+
+        </div>
+
+
+        <p
+          class="form-note"
+          id="formNote"
+          aria-live="polite"
+        >
+
+          Al enviar este formulario,
+          aceptas ser contactado por ACJ Soluciones
+          para atender tu solicitud.
+
+        </p>
+
+      </form>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+</main>
+
+
+
+<!-- =========================================================
+     FOOTER APUSIGN
+     ========================================================= -->
+
+<footer class="site-footer">
+
+  <div class="container footer-grid">
+
+
+    <div class="footer-brand">
 
       <a
         class="brand"
@@ -1367,2092 +3564,344 @@
 
         <img
           src="assets/logo-acj-apusign.png"
-          alt="ApuSign - ACJ Soluciones"
-          class="brand-logo"
+          alt="ApuSign de ACJ Soluciones"
+          class="footer-logo"
+          width="300"
+          height="123"
+          loading="lazy"
         >
 
       </a>
 
 
-      <nav
-        class="nav-links"
-        aria-label="Navegación principal"
-      >
+      <p>
+        Plataforma para gestionar documentos,
+        múltiples firmantes y procesos de firma digital
+        con clientes, proveedores y colaboradores.
+      </p>
 
-        <a href="#solucion">
-          Solución
-        </a>
 
-        <a href="#como-funciona">
-          Cómo funciona
-        </a>
+      <span class="footer-eyebrow">
+        Una solución de
+      </span>
 
-        <a href="#beneficios">
-          Beneficios
-        </a>
+      <strong class="footer-accred">
+        ACJ Soluciones
+      </strong>
 
-        <a href="#sectores">
-          Sectores
-        </a>
+    </div>
 
-        <a href="#preguntas">
-          Preguntas
-        </a>
 
-      </nav>
+
+    <nav aria-label="ApuSign">
+
+      <h3>
+        ApuSign
+      </h3>
+
+      <a href="#solucion">
+        Firma con terceros
+      </a>
+
+      <a href="#como-funciona">
+        Cómo funciona
+      </a>
+
+      <a href="#beneficios">
+        Beneficios
+      </a>
+
+      <a href="#sectores">
+        Sectores
+      </a>
+
+      <a href="#preguntas">
+        Preguntas frecuentes
+      </a>
+
+    </nav>
+
+
+
+    <nav aria-label="Casos de uso">
+
+      <h3>
+        Casos de uso
+      </h3>
+
+      <a href="#como-funciona">
+        Contratos
+      </a>
+
+      <a href="#como-funciona">
+        Boletas
+      </a>
+
+      <a href="#como-funciona">
+        Constancias
+      </a>
+
+      <a href="#como-funciona">
+        Autorizaciones
+      </a>
+
+      <a href="#como-funciona">
+        Documentos internos
+      </a>
+
+    </nav>
+
+
+
+    <nav aria-label="Contacto">
+
+      <h3>
+        Contacto
+      </h3>
+
+
+      <span class="footer-contact-line">
+
+        Jr. Cruz del Sur N.° 140,<br>
+        Of. 1115 Centro Empresarial Time,<br>
+        Santiago de Surco – Lima
+
+      </span>
 
 
       <a
-        class="btn btn-primary"
-        href="#demo"
+        href="https://wa.me/51904726882"
+        target="_blank"
+        rel="noopener"
       >
-        Solicitar demo
+        WhatsApp: +51 904 726 882
       </a>
 
-    </div>
 
-  </header>
+      <a
+        href="mailto:comercial@acj.pe"
+      >
+        comercial@acj.pe
+      </a>
 
 
+      <a
+        href="https://www.acj.pe/"
+        target="_blank"
+        rel="noopener"
+      >
+        www.acj.pe
+      </a>
 
-  <main>
 
+      <a href="#demo">
+        Solicitar una demo
+      </a>
 
-    <!-- ========================================
-         HERO
-    ======================================== -->
+    </nav>
 
-    <section
-      class="hero"
-      id="inicio"
-    >
+  </div>
 
-      <div class="container">
 
+  <div class="container copyright">
 
-        <div class="hero-grid">
+    <span>
+      © 2026 ACJ Soluciones. Todos los derechos reservados.
+    </span>
 
+    <span>
+      ApuSign · Gestión de firma digital para empresas.
+    </span>
 
-          <div>
+  </div>
 
-            <span class="eyebrow">
-              Firma digital para empresas
-            </span>
+</footer>
 
 
-            <h1>
 
-              Firma documentos con todas las personas que necesites,
+<!-- =========================================================
+     JS FORMULARIO APUSIGN
+     ========================================================= -->
 
-              <span class="highlight">
-                estén donde estén.
-              </span>
+<script>
 
-            </h1>
+  document.addEventListener(
+    "DOMContentLoaded",
+    function () {
 
+      const form =
+        document.getElementById(
+          "demoForm"
+        );
 
-            <p class="lead">
+      const formNote =
+        document.getElementById(
+          "formNote"
+        );
 
-              Apusign te permite crear flujos de trabajo para firmar contratos,
-              boletas, constancias y otros documentos mediante certificado digital,
-              biometría y OTP, de forma fácil, rápida y segura.
 
-            </p>
+      if (
+        !form ||
+        !formNote
+      ) {
+        return;
+      }
 
 
-            <div class="btn-row">
+      form.addEventListener(
+        "submit",
+        async function (event) {
 
-              <a
-                class="btn btn-primary"
-                href="#demo"
-              >
-                Quiero una demostración
-              </a>
+          event.preventDefault();
 
-              <a
-                class="btn btn-secondary"
-                href="#como-funciona"
-              >
-                Ver cómo funciona
-              </a>
 
-            </div>
+          if (!form.checkValidity()) {
 
+            form.reportValidity();
 
-            <div
-              class="hero-points"
-              aria-label="Características principales"
-            >
+            return;
 
-              <span>
-                Múltiples firmantes
-              </span>
+          }
 
-              <span>
-                Identificación segura
-              </span>
 
-              <span>
-                100% paperless
-              </span>
+          const button =
+            form.querySelector(
+              'button[type="submit"]'
+            );
 
-            </div>
 
-          </div>
+          if (
+            !button ||
+            button.disabled
+          ) {
+            return;
+          }
 
 
+          const originalText =
+            button.textContent;
 
-          <!-- VISUAL HERO -->
 
-          <div
-            class="hero-visual"
-            aria-label="Ilustración del flujo de firma digital"
-          >
+          button.disabled = true;
 
+          button.textContent =
+            "Enviando...";
 
-            <div class="floating-badge one">
 
-              <span class="floating-icon">
-                ✓
-              </span>
+          formNote.textContent = "";
 
-              Identidad validada
-
-            </div>
-
-
-            <div class="visual-card">
-
-
-              <svg
-                viewBox="0 0 690 520"
-                role="img"
-                aria-labelledby="apusignIllustrationTitle apusignIllustrationDesc"
-              >
-
-
-                <title id="apusignIllustrationTitle">
-                  Flujo digital de firma de documentos
-                </title>
-
-
-                <desc id="apusignIllustrationDesc">
-                  Documento enviado a varios firmantes que validan su identidad y firman desde diferentes dispositivos.
-                </desc>
-
-
-                <defs>
-
-                  <linearGradient
-                    id="screenGradient"
-                    x1="0"
-                    x2="1"
-                    y1="0"
-                    y2="1"
-                  >
-
-                    <stop
-                      offset="0%"
-                      stop-color="#1f2a73"
-                    />
-
-                    <stop
-                      offset="100%"
-                      stop-color="#d51a73"
-                    />
-
-                  </linearGradient>
-
-
-                  <filter
-                    id="shadow"
-                    x="-20%"
-                    y="-20%"
-                    width="140%"
-                    height="140%"
-                  >
-
-                    <feDropShadow
-                      dx="0"
-                      dy="18"
-                      stdDeviation="18"
-                      flood-color="#182033"
-                      flood-opacity="0.14"
-                    />
-
-                  </filter>
-
-                </defs>
-
-
-                <rect
-                  x="85"
-                  y="35"
-                  width="520"
-                  height="390"
-                  rx="28"
-                  fill="#ffffff"
-                  filter="url(#shadow)"
-                />
-
-
-                <rect
-                  x="85"
-                  y="35"
-                  width="520"
-                  height="66"
-                  rx="28"
-                  fill="url(#screenGradient)"
-                />
-
-
-                <circle
-                  cx="125"
-                  cy="68"
-                  r="8"
-                  fill="#ffffff"
-                  opacity=".75"
-                />
-
-
-                <circle
-                  cx="151"
-                  cy="68"
-                  r="8"
-                  fill="#ffffff"
-                  opacity=".45"
-                />
-
-
-                <circle
-                  cx="177"
-                  cy="68"
-                  r="8"
-                  fill="#ffffff"
-                  opacity=".28"
-                />
-
-
-                <rect
-                  x="119"
-                  y="130"
-                  width="220"
-                  height="250"
-                  rx="18"
-                  fill="#f4f6ff"
-                />
-
-
-                <rect
-                  x="148"
-                  y="160"
-                  width="160"
-                  height="15"
-                  rx="7"
-                  fill="#1f2a73"
-                  opacity=".76"
-                />
-
-
-                <rect
-                  x="148"
-                  y="193"
-                  width="130"
-                  height="9"
-                  rx="4"
-                  fill="#aeb6ca"
-                />
-
-
-                <rect
-                  x="148"
-                  y="215"
-                  width="160"
-                  height="9"
-                  rx="4"
-                  fill="#c6ccda"
-                />
-
-
-                <rect
-                  x="148"
-                  y="237"
-                  width="140"
-                  height="9"
-                  rx="4"
-                  fill="#c6ccda"
-                />
-
-
-                <rect
-                  x="148"
-                  y="282"
-                  width="144"
-                  height="58"
-                  rx="11"
-                  fill="#ffffff"
-                  stroke="#d51a73"
-                  stroke-width="3"
-                />
-
-
-                <path
-                  d="M166 317 C195 280 222 335 270 298"
-                  stroke="#d51a73"
-                  stroke-width="5"
-                  fill="none"
-                  stroke-linecap="round"
-                />
-
-
-                <circle
-                  cx="290"
-                  cy="316"
-                  r="10"
-                  fill="#d51a73"
-                  opacity=".15"
-                />
-
-
-                <rect
-                  x="373"
-                  y="133"
-                  width="188"
-                  height="62"
-                  rx="16"
-                  fill="#fff0f7"
-                />
-
-
-                <circle
-                  cx="407"
-                  cy="164"
-                  r="18"
-                  fill="#d51a73"
-                />
-
-
-                <path
-                  d="M400 164 l5 5 10 -12"
-                  stroke="#fff"
-                  stroke-width="4"
-                  fill="none"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                />
-
-
-                <rect
-                  x="438"
-                  y="151"
-                  width="92"
-                  height="8"
-                  rx="4"
-                  fill="#8f3d6b"
-                />
-
-
-                <rect
-                  x="438"
-                  y="169"
-                  width="70"
-                  height="7"
-                  rx="4"
-                  fill="#c28da9"
-                />
-
-
-                <rect
-                  x="373"
-                  y="211"
-                  width="188"
-                  height="62"
-                  rx="16"
-                  fill="#f4f6ff"
-                />
-
-
-                <circle
-                  cx="407"
-                  cy="242"
-                  r="18"
-                  fill="#1f2a73"
-                />
-
-
-                <path
-                  d="M407 230 v24 M395 242 h24"
-                  stroke="#fff"
-                  stroke-width="4"
-                  stroke-linecap="round"
-                />
-
-
-                <rect
-                  x="438"
-                  y="229"
-                  width="92"
-                  height="8"
-                  rx="4"
-                  fill="#4b568a"
-                />
-
-
-                <rect
-                  x="438"
-                  y="247"
-                  width="77"
-                  height="7"
-                  rx="4"
-                  fill="#aeb6ca"
-                />
-
-
-                <rect
-                  x="373"
-                  y="289"
-                  width="188"
-                  height="62"
-                  rx="16"
-                  fill="#f4f6ff"
-                />
-
-
-                <circle
-                  cx="407"
-                  cy="320"
-                  r="18"
-                  fill="#1f2a73"
-                />
-
-
-                <path
-                  d="M398 321 l6 6 12 -15"
-                  stroke="#fff"
-                  stroke-width="4"
-                  fill="none"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                />
-
-
-                <rect
-                  x="438"
-                  y="307"
-                  width="92"
-                  height="8"
-                  rx="4"
-                  fill="#4b568a"
-                />
-
-
-                <rect
-                  x="438"
-                  y="325"
-                  width="82"
-                  height="7"
-                  rx="4"
-                  fill="#aeb6ca"
-                />
-
-
-                <rect
-                  x="260"
-                  y="405"
-                  width="170"
-                  height="74"
-                  rx="22"
-                  fill="url(#screenGradient)"
-                  filter="url(#shadow)"
-                />
-
-
-                <path
-                  d="M314 443 l17 17 42 -48"
-                  stroke="#fff"
-                  stroke-width="10"
-                  fill="none"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                />
-
-
-              </svg>
-
-            </div>
-
-
-            <div class="floating-badge two">
-
-              <span class="floating-icon">
-                ✉
-              </span>
-
-              Flujo enviado por e-mail
-
-            </div>
-
-          </div>
-
-        </div>
-
-
-
-        <!-- TRUST BAR -->
-
-        <div
-          class="trust-bar"
-          aria-label="Resumen de confianza"
-        >
-
-
-          <div class="trust-item">
-
-            <strong>
-              ACJ Soluciones
-            </strong>
-
-            <span>
-              Empresa acreditada ante INDECOPI
-            </span>
-
-          </div>
-
-
-          <div class="trust-item">
-
-            <strong>
-              Firma flexible
-            </strong>
-
-            <span>
-              Certificado digital, biometría y OTP
-            </span>
-
-          </div>
-
-
-          <div class="trust-item">
-
-            <strong>
-              Sin límites operativos
-            </strong>
-
-            <span>
-              Agrega los firmantes que necesites
-            </span>
-
-          </div>
-
-
-          <div class="trust-item">
-
-            <strong>
-              Desde cualquier lugar
-            </strong>
-
-            <span>
-              Acceso mediante enlace seguro
-            </span>
-
-          </div>
-
-        </div>
-
-      </div>
-
-    </section>
-
-
-
-    <!-- ========================================
-         SOLUCIÓN
-    ======================================== -->
-
-    <section
-      class="section"
-      id="solucion"
-    >
-
-      <div class="container">
-
-
-        <div class="section-heading center">
-
-          <span class="eyebrow">
-            Preguntas reales. Soluciones concretas.
-          </span>
-
-
-          <h2>
-            ¿Tu proceso de firma todavía depende del papel y la coordinación manual?
-          </h2>
-
-
-          <p
-            class="lead"
-            style="margin-inline:auto"
-          >
-
-            Apusign transforma la firma de documentos en un flujo digital sencillo,
-            controlado y listo para operar con personas dentro o fuera de tu empresa.
-
-          </p>
-
-        </div>
-
-
-
-        <div class="problem-grid">
-
-
-          <article class="card question-card">
-
-            <div class="card-icon">
-              01
-            </div>
-
-            <p class="question">
-              ¿Pierdes tiempo enviando documentos y haciendo seguimiento?
-            </p>
-
-            <p class="answer">
-
-              <strong>
-                Centraliza el proceso.
-              </strong>
-
-              Crea un flujo, agrega a los firmantes
-              y permite que cada persona reciba su invitación por correo electrónico.
-
-            </p>
-
-          </article>
-
-
-          <article class="card question-card">
-
-            <div class="card-icon">
-              02
-            </div>
-
-            <p class="question">
-              ¿Necesitas saber quién firmó realmente?
-            </p>
-
-            <p class="answer">
-
-              <strong>
-                Refuerza la identificación.
-              </strong>
-
-              Apusign puede utilizar certificado digital, biometría y OTP
-              según el nivel de validación que requiera tu proceso.
-
-            </p>
-
-          </article>
-
-
-          <article class="card question-card">
-
-            <div class="card-icon">
-              03
-            </div>
-
-            <p class="question">
-              ¿Tus documentos deben ser firmados por varias personas?
-            </p>
-
-            <p class="answer">
-
-              <strong>
-                Agrega tantos participantes como necesites.
-              </strong>
-
-              Organiza el orden de firma y mantén el avance
-              del proceso en un solo lugar.
-
-            </p>
-
-          </article>
-
-
-          <article class="card question-card">
-
-            <div class="card-icon">
-              04
-            </div>
-
-            <p class="question">
-              ¿Tus clientes o colaboradores están en distintas ciudades?
-            </p>
-
-            <p class="answer">
-
-              <strong>
-                Firma desde cualquier lugar.
-              </strong>
-
-              Cada participante accede al documento mediante un enlace
-              enviado a su correo electrónico.
-
-            </p>
-
-          </article>
-
-
-          <article class="card question-card">
-
-            <div class="card-icon">
-              05
-            </div>
-
-            <p class="question">
-              ¿Quieres reducir impresiones, mensajería y almacenamiento?
-            </p>
-
-            <p class="answer">
-
-              <strong>
-                Digitaliza el ciclo completo.
-              </strong>
-
-              Descarga el documento firmado, almacénalo electrónicamente
-              y avanza hacia una operación paperless.
-
-            </p>
-
-          </article>
-
-
-          <article class="card question-card">
-
-            <div class="card-icon">
-              06
-            </div>
-
-            <p class="question">
-              ¿Necesitas una experiencia sencilla para cualquier usuario?
-            </p>
-
-            <p class="answer">
-
-              <strong>
-                Reduce la fricción.
-              </strong>
-
-              El firmante visualiza el documento,
-              se identifica y completa la firma siguiendo instrucciones claras.
-
-            </p>
-
-          </article>
-
-        </div>
-
-      </div>
-
-    </section>
-
-
-
-    <!-- ========================================
-         CÓMO FUNCIONA
-    ======================================== -->
-
-    <section
-      class="section section-soft"
-      id="como-funciona"
-    >
-
-      <div class="container process-wrap">
-
-
-        <div>
-
-          <span class="eyebrow">
-            Proceso simple
-          </span>
-
-
-          <h2>
-            ¿Cómo se firma un documento con Apusign?
-          </h2>
-
-
-          <p class="lead">
-
-            En pocos pasos puedes iniciar, completar y conservar
-            un proceso de firma con múltiples participantes.
-
-          </p>
-
-
-          <div class="use-cases">
-
-            <span class="chip">
-              Contratos
-            </span>
-
-            <span class="chip">
-              Boletas
-            </span>
-
-            <span class="chip">
-              Constancias
-            </span>
-
-            <span class="chip">
-              Concursos públicos
-            </span>
-
-            <span class="chip">
-              Acuerdos
-            </span>
-
-            <span class="chip">
-              Documentos internos
-            </span>
-
-          </div>
-
-        </div>
-
-
-
-        <div class="process-list">
-
-
-          <article class="process-step">
-
-            <div class="step-number">
-              1
-            </div>
-
-            <div>
-
-              <h3>
-                Sube el documento
-              </h3>
-
-              <p>
-                Carga el archivo que necesitas enviar para firma.
-              </p>
-
-            </div>
-
-          </article>
-
-
-          <article class="process-step">
-
-            <div class="step-number">
-              2
-            </div>
-
-            <div>
-
-              <h3>
-                Agrega a los firmantes
-              </h3>
-
-              <p>
-                Registra los contactos y define cómo participará cada persona en el flujo.
-              </p>
-
-            </div>
-
-          </article>
-
-
-          <article class="process-step">
-
-            <div class="step-number">
-              3
-            </div>
-
-            <div>
-
-              <h3>
-                Envía la invitación
-              </h3>
-
-              <p>
-                Cada firmante recibe en su correo electrónico un enlace para acceder al documento.
-              </p>
-
-            </div>
-
-          </article>
-
-
-          <article class="process-step">
-
-            <div class="step-number">
-              4
-            </div>
-
-            <div>
-
-              <h3>
-                Valida la identidad y firma
-              </h3>
-
-              <p>
-                La persona revisa el documento, se identifica
-                y firma mediante el mecanismo definido.
-              </p>
-
-            </div>
-
-          </article>
-
-
-          <article class="process-step">
-
-            <div class="step-number">
-              5
-            </div>
-
-            <div>
-
-              <h3>
-                Descarga y conserva
-              </h3>
-
-              <p>
-                Obtén el documento firmado y guárdalo
-                en tu repositorio o sistema de gestión.
-              </p>
-
-            </div>
-
-          </article>
-
-        </div>
-
-      </div>
-
-    </section>
-
-
-
-    <!-- ========================================
-         BENEFICIOS
-    ======================================== -->
-
-    <section
-      class="section"
-      id="beneficios"
-    >
-
-      <div class="container">
-
-
-        <div class="section-heading">
-
-          <span class="eyebrow">
-            Beneficios para tu operación
-          </span>
-
-
-          <h2>
-            Menos tareas manuales. Más velocidad para cerrar procesos.
-          </h2>
-
-
-          <p class="lead">
-
-            Apusign ayuda a las empresas a reducir tiempos,
-            mejorar la experiencia de los firmantes
-            y mantener sus documentos organizados.
-
-          </p>
-
-        </div>
-
-
-
-        <div class="benefit-grid">
-
-
-          <article class="card">
-
-            <div class="card-icon">
-              ✓
-            </div>
-
-            <h3>
-              Autenticación del firmante
-            </h3>
-
-            <p>
-              Valida la identidad de la persona al momento de realizar la firma.
-            </p>
-
-          </article>
-
-
-          <article class="card">
-
-            <div class="card-icon">
-              ∞
-            </div>
-
-            <h3>
-              Múltiples participantes
-            </h3>
-
-            <p>
-              Incluye a todas las personas que deban revisar o firmar el documento.
-            </p>
-
-          </article>
-
-
-          <article class="card">
-
-            <div class="card-icon">
-              ⚡
-            </div>
-
-            <h3>
-              Procesos más rápidos
-            </h3>
-
-            <p>
-              Reduce coordinaciones, desplazamientos y esperas asociadas a la firma física.
-            </p>
-
-          </article>
-
-
-          <article class="card">
-
-            <div class="card-icon">
-              ☁
-            </div>
-
-            <h3>
-              Acceso remoto
-            </h3>
-
-            <p>
-              Permite que cada firmante participe desde el lugar donde se encuentre.
-            </p>
-
-          </article>
-
-
-          <article class="card">
-
-            <div class="card-icon">
-              ▣
-            </div>
-
-            <h3>
-              Operación paperless
-            </h3>
-
-            <p>
-              Disminuye impresiones, uso de papel,
-              mensajería y almacenamiento físico.
-            </p>
-
-          </article>
-
-
-          <article class="card">
-
-            <div class="card-icon">
-              ↓
-            </div>
-
-            <h3>
-              Documento disponible
-            </h3>
-
-            <p>
-              Descarga el archivo firmado y consérvalo
-              en tus sistemas o repositorios.
-            </p>
-
-          </article>
-
-        </div>
-
-      </div>
-
-    </section>
-
-
-
-    <!-- ========================================
-         PROPUESTA DE VALOR
-    ======================================== -->
-
-    <section class="section section-soft">
-
-      <div class="container process-wrap">
-
-
-        <div class="value-box">
-
-          <h2>
-            Convierte la firma en una ventaja competitiva.
-          </h2>
-
-
-          <p>
-
-            No se trata solo de dejar de imprimir.
-
-            Se trata de cerrar contratos, aprobar documentos
-            y atender a clientes con mayor rapidez,
-            trazabilidad y una experiencia digital alineada
-            con la forma en que hoy trabajan las empresas.
-
-          </p>
-
-
-          <ul class="value-list">
-
-            <li>
-              Reduce el tiempo entre el envío y la firma.
-            </li>
-
-            <li>
-              Facilita la participación de clientes,
-              proveedores y colaboradores.
-            </li>
-
-            <li>
-              Estandariza los flujos de aprobación y firma.
-            </li>
-
-            <li>
-              Mejora la continuidad operativa
-              sin depender de la ubicación física.
-            </li>
-
-          </ul>
-
-        </div>
-
-
-
-        <div>
-
-          <span class="eyebrow">
-            Propuesta de valor
-          </span>
-
-
-          <h2>
-            ¿Por qué seguir esperando días para firmar un documento?
-          </h2>
-
-
-          <p class="lead">
-
-            Con Apusign, tu empresa puede pasar de un proceso
-            fragmentado y manual a una experiencia digital
-            en la que cada participante recibe, revisa,
-            se identifica y firma desde un flujo organizado.
-
-          </p>
-
-
-          <div class="btn-row">
-
-            <a
-              class="btn btn-primary"
-              href="#demo"
-            >
-              Digitalizar mi proceso de firma
-            </a>
-
-          </div>
-
-        </div>
-
-      </div>
-
-    </section>
-
-
-
-    <!-- ========================================
-         SECTORES
-    ======================================== -->
-
-    <section
-      class="section"
-      id="sectores"
-    >
-
-      <div class="container">
-
-
-        <div class="section-heading center">
-
-          <span class="eyebrow">
-            Una plataforma, múltiples sectores
-          </span>
-
-
-          <h2>
-            ¿Dónde puede utilizarse Apusign?
-          </h2>
-
-
-          <p
-            class="lead"
-            style="margin-inline:auto"
-          >
-
-            En cualquier organización que necesite formalizar documentos
-            con rapidez y coordinar la participación de una o varias personas.
-
-          </p>
-
-        </div>
-
-
-
-        <div class="sector-grid">
-
-
-          <article class="card sector-card">
-
-            <div class="card-icon">
-              B
-            </div>
-
-            <h3>
-              Banca y finanzas
-            </h3>
-
-            <p>
-              Contratos, solicitudes, autorizaciones y documentación de clientes.
-            </p>
-
-          </article>
-
-
-          <article class="card sector-card">
-
-            <div class="card-icon">
-              T
-            </div>
-
-            <h3>
-              Telecomunicaciones
-            </h3>
-
-            <p>
-              Altas de servicio, acuerdos comerciales y documentos operativos.
-            </p>
-
-          </article>
-
-
-          <article class="card sector-card">
-
-            <div class="card-icon">
-              +
-            </div>
-
-            <h3>
-              Salud
-            </h3>
-
-            <p>
-              Consentimientos, constancias y documentación administrativa.
-            </p>
-
-          </article>
-
-
-          <article class="card sector-card">
-
-            <div class="card-icon">
-              A
-            </div>
-
-            <h3>
-              Agroexportación
-            </h3>
-
-            <p>
-              Contratos, órdenes, documentación laboral
-              y coordinación con terceros.
-            </p>
-
-          </article>
-
-
-          <article class="card sector-card">
-
-            <div class="card-icon">
-              ⌂
-            </div>
-
-            <h3>
-              Inmobiliaria
-            </h3>
-
-            <p>
-              Reservas, contratos, acuerdos y documentación
-              con clientes y proveedores.
-            </p>
-
-          </article>
-
-
-          <article class="card sector-card">
-
-            <div class="card-icon">
-              E
-            </div>
-
-            <h3>
-              Educación
-            </h3>
-
-            <p>
-              Constancias, matrículas, autorizaciones
-              y documentos institucionales.
-            </p>
-
-          </article>
-
-        </div>
-
-      </div>
-
-    </section>
-
-
-
-    <!-- ========================================
-         POR QUÉ ACJ
-    ======================================== -->
-
-    <section class="section section-soft">
-
-      <div class="container">
-
-
-        <div class="section-heading">
-
-          <span class="eyebrow">
-            Confianza y experiencia
-          </span>
-
-
-          <h2>
-            ¿Por qué confiar en ACJ Soluciones?
-          </h2>
-
-        </div>
-
-
-
-        <div class="why-grid">
-
-
-          <article class="why-main">
-
-            <span
-              class="eyebrow"
-              style="
-                background:rgba(255,255,255,.12);
-                color:#fff;
-              "
-            >
-              Respaldo empresarial
-            </span>
-
-
-            <h2>
-              Una solución acompañada por especialistas en tecnología y firma digital.
-            </h2>
-
-
-            <p>
-
-              ACJ Soluciones es una empresa acreditada ante INDECOPI
-              y orientada a implementar soluciones digitales
-              para empresas de distintos sectores.
-
-            </p>
-
-
-            <p>
-
-              Nuestro enfoque combina tecnología,
-              experiencia de usuario y acompañamiento
-              para que la adopción de la firma digital
-              sea clara, ordenada y útil para tu negocio.
-
-            </p>
-
-          </article>
-
-
-
-          <div class="why-side">
-
-
-            <article class="card">
-
-              <div class="card-icon">
-                01
-              </div>
-
-              <h3>
-                Conocimiento especializado
-              </h3>
-
-              <p>
-                Entendemos los procesos de firma,
-                identificación y gestión documental empresarial.
-              </p>
-
-            </article>
-
-
-            <article class="card">
-
-              <div class="card-icon">
-                02
-              </div>
-
-              <h3>
-                Acompañamiento cercano
-              </h3>
-
-              <p>
-                Te ayudamos a evaluar el flujo más adecuado
-                para tus documentos y usuarios.
-              </p>
-
-            </article>
-
-
-            <article class="card">
-
-              <div class="card-icon">
-                03
-              </div>
-
-              <h3>
-                Solución adaptable
-              </h3>
-
-              <p>
-                Apusign puede aplicarse a distintos tipos
-                de documentos, áreas y sectores.
-              </p>
-
-            </article>
-
-          </div>
-
-        </div>
-
-      </div>
-
-    </section>
-
-
-
-    <!-- ========================================
-         FAQ
-    ======================================== -->
-
-    <section
-      class="section"
-      id="preguntas"
-    >
-
-      <div class="container">
-
-
-        <div class="section-heading center">
-
-          <span class="eyebrow">
-            Preguntas frecuentes
-          </span>
-
-
-          <h2>
-            Lo que necesitas saber antes de empezar
-          </h2>
-
-        </div>
-
-
-
-        <div class="faq">
-
-
-          <details>
-
-            <summary>
-              ¿El firmante necesita estar en la misma ciudad?
-            </summary>
-
-            <p>
-
-              No. El firmante recibe un enlace por correo electrónico
-              y puede revisar, identificarse y firmar
-              desde el lugar donde se encuentre.
-
-            </p>
-
-          </details>
-
-
-          <details>
-
-            <summary>
-              ¿Puedo agregar a varias personas en un mismo documento?
-            </summary>
-
-            <p>
-
-              Sí. Puedes incorporar a todos los participantes
-              que necesites y organizar el proceso
-              mediante un flujo de trabajo.
-
-            </p>
-
-          </details>
-
-
-          <details>
-
-            <summary>
-              ¿Qué métodos de firma e identificación utiliza Apusign?
-            </summary>
-
-            <p>
-
-              La plataforma puede operar con certificado digital,
-              biometría y OTP, de acuerdo con el flujo
-              definido para cada proceso.
-
-            </p>
-
-          </details>
-
-
-          <details>
-
-            <summary>
-              ¿Qué tipos de documentos puedo gestionar?
-            </summary>
-
-            <p>
-
-              Puedes utilizar Apusign para contratos,
-              boletas, constancias, concursos públicos,
-              acuerdos, autorizaciones y otros documentos empresariales.
-
-            </p>
-
-          </details>
-
-
-          <details>
-
-            <summary>
-              ¿Puedo descargar el documento al finalizar?
-            </summary>
-
-            <p>
-
-              Sí. Una vez completado el proceso,
-              el documento firmado puede descargarse
-              y almacenarse en el repositorio
-              que utilice tu organización.
-
-            </p>
-
-          </details>
-
-        </div>
-
-      </div>
-
-    </section>
-
-
-
-    <!-- ========================================
-         CTA + FORMULARIO
-    ======================================== -->
-
-    <section
-      class="cta"
-      id="demo"
-    >
-
-      <div class="container">
-
-
-        <div class="cta-box">
-
-
-          <div>
-
-            <span
-              class="eyebrow"
-              style="
-                background:rgba(255,255,255,.12);
-                color:#fff;
-              "
-            >
-              Solicita una demostración
-            </span>
-
-
-            <h2>
-              ¿Listo para firmar documentos sin papel, demoras ni fronteras?
-            </h2>
-
-
-            <p>
-
-              Cuéntanos qué documentos necesitas firmar
-              y te mostraremos cómo Apusign
-              puede adaptarse al flujo de tu empresa.
-
-            </p>
-
-
-            <div class="btn-row">
-
-              <a
-                class="btn btn-white"
-                href="mailto:comercial@acj.pe"
-              >
-                Hablar con un asesor
-              </a>
-
-            </div>
-
-          </div>
-
-
-
-          <!-- ========================================
-               FORMULARIO APUSIGN
-          ======================================== -->
-
-          <form
-            class="lead-form"
-            id="demoForm"
-            novalidate
-          >
-
-
-            <!-- HONEYPOT ANTIBOTS -->
-
-            <div
-              class="hp-field"
-              aria-hidden="true"
-            >
-
-              <label for="website">
-                Website
-              </label>
-
-              <input
-                type="text"
-                id="website"
-                name="website"
-                tabindex="-1"
-                autocomplete="off"
-              >
-
-            </div>
-
-
-
-            <div class="form-grid">
-
-
-              <div class="field">
-
-                <label for="nombre">
-                  Nombre *
-                </label>
-
-                <input
-                  id="nombre"
-                  name="nombre"
-                  type="text"
-                  placeholder="Tu nombre"
-                  maxlength="120"
-                  autocomplete="name"
-                  required
-                />
-
-              </div>
-
-
-              <div class="field">
-
-                <label for="empresa">
-                  Empresa *
-                </label>
-
-                <input
-                  id="empresa"
-                  name="empresa"
-                  type="text"
-                  placeholder="Nombre de empresa"
-                  maxlength="150"
-                  autocomplete="organization"
-                  required
-                />
-
-              </div>
-
-
-              <div class="field">
-
-                <label for="email">
-                  Correo corporativo *
-                </label>
-
-                <input
-                  id="email"
-                  name="email"
-                  type="email"
-                  placeholder="nombre@empresa.com"
-                  maxlength="180"
-                  autocomplete="email"
-                  required
-                />
-
-              </div>
-
-
-              <div class="field">
-
-                <label for="telefono">
-                  Teléfono
-                </label>
-
-                <input
-                  id="telefono"
-                  name="telefono"
-                  type="tel"
-                  placeholder="+51 999 999 999"
-                  maxlength="25"
-                  autocomplete="tel"
-                />
-
-              </div>
-
-
-              <div class="field full">
-
-                <label for="mensaje">
-                  ¿Qué documentos necesitas firmar?
-                </label>
-
-                <textarea
-                  id="mensaje"
-                  name="mensaje"
-                  maxlength="2000"
-                  placeholder="Ejemplo: contratos con clientes y boletas de pago"
-                ></textarea>
-
-              </div>
-
-
-              <div class="field full">
-
-                <button
-                  class="btn btn-primary"
-                  type="submit"
-                >
-                  Solicitar demo de Apusign
-                </button>
-
-              </div>
-
-            </div>
-
-
-            <p
-              class="form-note"
-              id="formNote"
-              aria-live="polite"
-            >
-
-              Al enviar este formulario,
-              aceptas ser contactado por ACJ Soluciones
-              para atender tu solicitud.
-
-            </p>
-
-          </form>
-
-        </div>
-
-      </div>
-
-    </section>
-
-  </main>
-
-
-
-  <!-- ========================================
-       FOOTER
-  ======================================== -->
-
-  <footer>
-
-    <div class="container footer-grid">
-
-
-      <div class="footer-brand">
-
-        <img
-          src="assets/logo-acj-apusign.png"
-          alt="ApuSign - ACJ Soluciones"
-          class="footer-logo"
-        >
-
-
-        <small>
-          APUSIGN · FIRMA DIGITAL PARA EMPRESAS
-        </small>
-
-      </div>
-
-
-      <p class="footer-copy">
-        © 2026 ACJ Soluciones. Todos los derechos reservados.
-      </p>
-
-    </div>
-
-  </footer>
-
-
-
-  <!-- ========================================
-       JS FORMULARIO APUSIGN
-  ======================================== -->
-
-  <script>
-
-    document.addEventListener(
-      "DOMContentLoaded",
-      function () {
-
-        const form =
-          document.getElementById(
-            "demoForm"
-          );
-
-        const formNote =
-          document.getElementById(
-            "formNote"
+          formNote.classList.remove(
+            "error",
+            "success"
           );
 
 
-        if (
-          !form ||
-          !formNote
-        ) {
-          return;
-        }
+          try {
 
 
-        form.addEventListener(
-          "submit",
-          async function (event) {
-
-            event.preventDefault();
+            const formData =
+              new FormData(form);
 
 
-            /* Validación HTML */
-
-            if (!form.checkValidity()) {
-
-              form.reportValidity();
-
-              return;
-
-            }
-
-
-            const button =
-              form.querySelector(
-                'button[type="submit"]'
+            const response =
+              await fetch(
+                "https://acj.pe/api/apusign-contact.php",
+                {
+                  method: "POST",
+                  body: formData,
+                  headers: {
+                    "Accept":
+                      "application/json"
+                  }
+                }
               );
 
 
-            if (
-              !button ||
-              button.disabled
-            ) {
-              return;
-            }
-
-
-            const originalText =
-              button.textContent;
-
-
-            /* Estado enviando */
-
-            button.disabled = true;
-
-            button.textContent =
-              "Enviando...";
-
-
-            formNote.textContent = "";
-
-            formNote.classList.remove(
-              "error",
-              "success"
-            );
+            let result;
 
 
             try {
 
+              result =
+                await response.json();
 
-              const formData =
-                new FormData(form);
-
-
-              /* ========================================
-                 ENDPOINT PHP ACJ
-              ======================================== */
-
-              const response =
-                await fetch(
-                  "https://acj.pe/api/apusign-contact.php",
-                  {
-                    method: "POST",
-                    body: formData,
-                    headers: {
-                      "Accept":
-                        "application/json"
-                    }
-                  }
-                );
-
-
-              /* ========================================
-                 VALIDAR JSON
-              ======================================== */
-
-              let result;
-
-
-              try {
-
-                result =
-                  await response.json();
-
-              } catch (jsonError) {
-
-                console.error(
-                  "[ApuSign JSON]",
-                  jsonError
-                );
-
-
-                throw new Error(
-                  "El servidor no devolvió una respuesta válida."
-                );
-
-              }
-
-
-              /* ========================================
-                 ERROR DEL SERVIDOR
-              ======================================== */
-
-              if (
-                !response.ok ||
-                !result.ok
-              ) {
-
-                throw new Error(
-                  result.message ||
-                  "No fue posible enviar la solicitud."
-                );
-
-              }
-
-
-              /* ========================================
-                 ÉXITO
-              ======================================== */
-
-              form.reset();
-
-
-              formNote.textContent =
-                "Gracias. Su solicitud fue enviada correctamente. Un especialista de ACJ se pondrá en contacto con usted.";
-
-
-              formNote.classList.add(
-                "success"
-              );
-
-
-            } catch (error) {
-
+            } catch (jsonError) {
 
               console.error(
-                "[ApuSign Form]",
-                error
+                "[ApuSign JSON]",
+                jsonError
               );
 
 
-              formNote.textContent =
-                error.message ||
-                "Ocurrió un problema al enviar la solicitud. Inténtelo nuevamente.";
-
-
-              formNote.classList.add(
-                "error"
+              throw new Error(
+                "El servidor no devolvió una respuesta válida."
               );
-
-
-            } finally {
-
-
-              button.disabled = false;
-
-
-              button.textContent =
-                originalText;
 
             }
 
+
+            if (
+              !response.ok ||
+              !result.ok
+            ) {
+
+              throw new Error(
+                result.message ||
+                "No fue posible enviar la solicitud."
+              );
+
+            }
+
+
+            form.reset();
+
+
+            formNote.textContent =
+              "Gracias. Su solicitud fue enviada correctamente. Un especialista de ACJ se pondrá en contacto con usted.";
+
+
+            formNote.classList.add(
+              "success"
+            );
+
+
+          } catch (error) {
+
+
+            console.error(
+              "[ApuSign Form]",
+              error
+            );
+
+
+            formNote.textContent =
+              error.message ||
+              "Ocurrió un problema al enviar la solicitud. Inténtelo nuevamente.";
+
+
+            formNote.classList.add(
+              "error"
+            );
+
+
+          } finally {
+
+
+            button.disabled = false;
+
+
+            button.textContent =
+              originalText;
+
           }
-        );
 
-      }
-    );
+        }
+      );
 
-  </script>
+    }
+  );
+
+</script>
 
 
 </body>
